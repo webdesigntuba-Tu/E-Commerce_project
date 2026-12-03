@@ -1,0 +1,64 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fa;
+  color: #212529;
+}
+.topbar {
+  font-size: 0.9rem;
+}
+.navbar-brand {
+  font-weight: 700;
+}
+.hero-img {
+  height: 430px;
+  object-fit: cover;
+}
+.product-card img {
+  height: 220px;
+  object-fit: cover;
+}
+.product-card:hover {
+  transform: translateY(-3px);
+}
+.product-card {
+  transition: 0.2s;
+}
+.page-banner {
+  background: linear-gradient(90deg, #0d6efd, #084298);
+  color: #fff;
+  padding: 55px 0;
+}
+.section-title {
+  border-left: 5px solid #0d6efd;
+  padding-left: 12px;
+  margin-bottom: 24px;
+}
+.zoom-box {
+  overflow: hidden;
+  border-radius: 10px;
+}
+.zoom-box img {
+  width: 100%;
+  transition: transform 0.4s;
+}
+.zoom-box:hover img {
+  transform: scale(1.25);
+}
+.footer {
+  background: #212529;
+  color: #fff;
+}
+.footer a {
+  color: #adb5bd;
+  text-decoration: none;
+}
+.footer a:hover {
+  color: #fff;
+}
+.login-box {
+  max-width: 480px;
+  margin: 70px auto;
+}
+.date-time {
+  font-size: 0.9rem;
+}
